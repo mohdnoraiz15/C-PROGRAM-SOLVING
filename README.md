@@ -1,6 +1,5 @@
 # PPS Lab Programs (Programming for Problem Solving)
 
-All 112 problems from the Foundation question bank, solved in C and written in the beginner-friendly style of the PPS Lab Manual (Lords Institute of Engineering and Technology).
 
 ## Folder structure
 
